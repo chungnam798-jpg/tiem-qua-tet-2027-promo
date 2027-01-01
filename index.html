@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiệm Quà Tết 2027 — Video Promo Full HD 1080p</title>
+  <style>
+    :root {
+      --wine-deep: #1d0509;
+      --gold: #c59b49;
+      --gold2: #ead29d;
+      --ivory: #f8f4ec;
+      --muted: #d9c8b4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: var(--ivory);
+      background: radial-gradient(1200px 700px at 50% 0%, #490d16 0%, var(--wine-deep) 70%);
+      display: flex;
+      justify-content: center;
+      padding: 20px 14px 44px;
+    }
+    .wrap { width: 100%; max-width: 980px; }
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold2);
+      font-weight: 700;
+    }
+    h1 {
+      margin: 6px 0 14px;
+      font-size: clamp(20px, 5vw, 30px);
+      font-weight: 700;
+      color: #fffaf0;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .tab {
+      flex: 1 1 160px;
+      border: 1px solid rgba(234, 210, 157, 0.28);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--muted);
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: linear-gradient(135deg, var(--gold2), var(--gold));
+      color: var(--wine-deep);
+      border-color: transparent;
+    }
+    .card {
+      background: rgba(0, 0, 0, 0.42);
+      border: 1px solid rgba(234, 210, 157, 0.3);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 56px rgba(0, 0, 0, 0.55);
+    }
+    video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #0e0204;
+    }
+    .bar {
+      padding: 16px;
+      background: rgba(43, 7, 12, 0.78);
+      border-top: 1px solid rgba(234, 210, 157, 0.2);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .meta strong { color: var(--gold2); }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      flex: 1 1 200px;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      padding: 12px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold2), var(--gold));
+      color: var(--wine-deep);
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--ivory);
+      border: 1px solid rgba(234, 210, 157, 0.35);
+    }
+    .sheet {
+      margin-top: 22px;
+      width: 100%;
+      border-radius: 14px;
+      border: 1px solid rgba(234, 210, 157, 0.24);
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="eyebrow">Tiệm Quà Tết 2027 • 1920×1080 @ 30fps • 37.6s</div>
+    <h1>Video Promo — tetsumvay2027.pages.dev</h1>
+
+    <div class="tabs">
+      <button class="tab active" id="btn-bgm" onclick="switchTrack('bgm')">Bản đầy đủ (BGM + SFX)</button>
+      <button class="tab" id="btn-nobgm" onclick="switchTrack('nobgm')">Bản chỉ SFX (Không nhạc)</button>
+    </div>
+
+    <div class="card">
+      <video id="vid" controls playsinline preload="metadata" poster="./poster.png">
+        <source id="vsrc" src="./tiem-qua-tet-2027-promo.mp4" type="video/mp4" />
+      </video>
+      <div class="bar">
+        <div class="meta" id="meta">
+          Đang phát: <strong>tiem-qua-tet-2027-promo.mp4</strong> · Full HD 1080p · Nhạc nền khớp nhịp + 9 SFX CC0
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="./tiem-qua-tet-2027-promo.mp4" download="tiem-qua-tet-2027-promo.mp4">⬇ Tải bản đầy đủ (33 MB)</a>
+          <a class="btn btn-secondary" href="./tiem-qua-tet-2027-promo-nobgm.mp4" download="tiem-qua-tet-2027-promo-nobgm.mp4">⬇ Tải bản chỉ SFX (33 MB)</a>
+        </div>
+      </div>
+    </div>
+
+    <img class="sheet" src="./storyboard-contact-sheet.png" alt="12 khung hình chính của video promo Tiệm Quà Tết 2027" />
+  </div>
+
+  <script>
+    function switchTrack(mode) {
+      const v = document.getElementById('vid');
+      const s = document.getElementById('vsrc');
+      const m = document.getElementById('meta');
+      const t = v.currentTime || 0;
+      const wasPlaying = !v.paused;
+      document.getElementById('btn-bgm').classList.toggle('active', mode === 'bgm');
+      document.getElementById('btn-nobgm').classList.toggle('active', mode === 'nobgm');
+      if (mode === 'bgm') {
+        s.src = './tiem-qua-tet-2027-promo.mp4';
+        m.innerHTML = 'Đang phát: <strong>tiem-qua-tet-2027-promo.mp4</strong> · Full HD 1080p · Nhạc nền khớp nhịp + 9 SFX CC0';
+      } else {
+        s.src = './tiem-qua-tet-2027-promo-nobgm.mp4';
+        m.innerHTML = 'Đang phát: <strong>tiem-qua-tet-2027-promo-nobgm.mp4</strong> · Full HD 1080p · Chỉ giữ SFX để dễ ghép nhạc Tết riêng';
+      }
+      v.load();
+      v.addEventListener('loadedmetadata', function onMeta() {
+        v.removeEventListener('loadedmetadata', onMeta);
+        v.currentTime = Math.min(t, v.duration || t);
+        if (wasPlaying) v.play().catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>
